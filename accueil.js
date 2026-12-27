@@ -54,7 +54,10 @@
     // Des voisins qui partent ensemble tireraient tous en même temps.
     f.attente = setTimeout(async () => {
       const v = f.video;
-      try { await v.play(); v.classList.add('vue'); fixe.hidden = f.sien.hidden = false; } catch { /* Lecture refusée : l'affiche reste. */ }
+      try { await v.play(); v.classList.add('vue'); fixe.hidden = f.sien.hidden = false; } catch (e) {
+        // L'iPhone en économie d'énergie attend un geste : l'affiche reste, avec le bouton pour lancer.
+        if (e.name === 'NotAllowedError' && f.video === v && voulu) { voulu = false; boutons.forEach(nommer); films.forEach(jouer); }
+      }
     }, f.video.classList.contains('vue') ? 0 : +f.boite.dataset.retard || 0);
   };
   const guetter = (marge, seuil, suite) => { const o = new IntersectionObserver((l) => l.forEach((e) => suite(de.get(e.target), e.isIntersecting)), { rootMargin: marge, threshold: seuil }); films.forEach((f) => o.observe(f.boite)); return o; };
