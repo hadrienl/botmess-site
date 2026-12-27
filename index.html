@@ -3,17 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>BotMess</title>
-<style>
-body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;font:18px/1.5 system-ui,sans-serif;background:#16181d;color:#f2efe8;padding:0 24px}
-h1{font-size:48px;margin:0 0 8px}
-p{margin:0}
-</style>
+<title>BotMess, pagaille programmée</title>
+<meta name="description" content="Cinq cartes, un robot, et tout ce qui peut mal tourner. Bientôt sur iPhone, iPad et Android.">
+<meta name="theme-color" content="#a9cbd9">
+<link rel="canonical" href="https://botmess.hadrien.eu/">
+<link rel="alternate" hreflang="fr" href="https://botmess.hadrien.eu/">
+<link rel="alternate" hreflang="en" href="https://botmess.hadrien.eu/en/">
+<link rel="preload" href="medias/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="medias/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="accueil.css">
+<script src="accueil.js" defer></script>
 </head>
 <body>
-<h1>BotMess</h1>
-<p>Le site arrive bientôt.</p>
-<p lang="en">The site is coming soon.</p>
+<main>
+<section class="case premiere" style="--ciel:#a9cbd9">
+ <nav class="entete" aria-label="Site"><a href="en/" hreflang="en" lang="en">English</a></nav>
+ <div class="texte">
+  <h1 class="logo"><span class="hors-vue">BotMess</span><span class="logo-dessin" aria-hidden="true"><span class="logo-bot">Bot</span><svg class="logo-choc" viewBox="-50 -50 100 100"><path d="M16 -4.5 L48 0 L16 4.5Z" transform="rotate(-68)"/><path d="M16 -4.5 L38 0 L16 4.5Z" transform="rotate(-38)"/><path d="M16 -4.5 L39 0 L16 4.5Z" transform="rotate(-100)"/><path d="M16 -4.5 L36 0 L16 4.5Z" transform="rotate(68)"/><path d="M16 -4.5 L43.5 0 L16 4.5Z" transform="rotate(104)"/></svg><span class="lettre" style="--x:.05em;--y:-.03em;--angle:5deg;--rang:0">M</span><span class="lettre" style="--x:.05em;--y:.06em;--angle:-9deg;--rang:1">e</span><span class="lettre" style="--x:.06em;--y:-.05em;--angle:11deg;--rang:2">s</span><span class="lettre" style="--x:.1em;--y:.1em;--angle:24deg;--rang:3">s</span></span></h1>
+  <p class="devise">Cinq cartes, un robot, et tout ce qui peut mal tourner</p>
+  <p class="suite"><span class="sortie">Bientôt sur iPhone, iPad et Android</span><a href="#tour">Voir comment ça tourne mal</a></p>
+ </div>
+ <div class="image film" data-film="heros"><picture><source media="(max-width:599px)" srcset="medias/heros-p.webp" width="780" height="1000"><img src="medias/heros-l.webp" width="1600" height="900" alt="Sur un carrefour en travaux, un homard mécanique percute un robot maçon, qui décolle. Derrière eux, une escargote tire une courge au canon." fetchpriority="high"></picture></div>
+</section>
+
+<section class="case plan" id="tour" style="--ciel:#fffdf8">
+ <div class="texte">
+  <h2>Vous avez un plan</h2>
+  <p>On ne pilote pas son robot : on le programme. À chaque tour, posez cinq cartes, et le trajet prévu s’affiche. Il mène à la balise. Il est parfait.</p>
+  <ol class="main" aria-label="Votre programme"><li class="carte avance" style="--e:-2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>1</b><span>Avance 1</span></li><li class="carte tourne" style="--e:-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-6q0-5 5-5h11M14 3l6 6-6 6"/></svg><span>Droite</span></li><li class="carte avance" style="--e:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>3</b><span>Avance 3</span></li><li class="carte recule" style="--e:1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg><span>Recule</span></li><li class="carte tourne" style="--e:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10c0-8 11-8 11 0v10M10.5 14.5L16 20l5.5-5.5"/></svg><span>Demi-tour</span></li></ol>
+ </div>
+ <div class="image film" data-film="plan"><picture><source media="(max-width:599px)" srcset="medias/plan-p.webp" width="780" height="1000"><img src="medias/plan-l.webp" width="1600" height="900" alt="Vu d’en haut, un plateau cousu de feutrine. Un tracé numéroté montre le trajet prévu du robot, qui s’arrête sur la balise." loading="lazy"></picture></div>
+</section>
+
+<section class="case plateau nuit" style="--ciel:#122f2e">
+ <div class="texte">
+  <div class="programme" role="img" aria-label="Carte 2 sur 5 : Droite"><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>1</b></span><span class="carte tourne jouee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-6q0-5 5-5h11M14 3l6 6-6 6"/></svg></span><span class="carte avance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>3</b></span><span class="carte recule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></span><span class="carte tourne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10c0-8 11-8 11 0v10M10.5 14.5L16 20l5.5-5.5"/></svg></span></div>
+  <h2>Le plateau en a un autre</h2>
+  <p>Tapis roulants, engrenages, pousseurs et lasers se mettent en marche après chaque carte. Personne n’a demandé son avis à Sire Fusible.</p>
+ </div>
+ <div class="image film" data-film="plateau"><picture><source media="(max-width:599px)" srcset="medias/plateau-p.webp" width="780" height="1000"><img src="medias/plateau-l.webp" width="1600" height="900" alt="Un tapis roulant emporte trois robots sur un circuit imprimé. Le premier bascule déjà dans la fosse, au bout." loading="lazy"></picture></div>
+</section>
+
+<section class="case voisins nuit" style="--ciel:#160b34">
+ <div class="texte">
+  <div class="programme" role="img" aria-label="Carte 3 sur 5 : Avance 3"><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>1</b></span><span class="carte tourne passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-6q0-5 5-5h11M14 3l6 6-6 6"/></svg></span><span class="carte avance jouee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>3</b></span><span class="carte recule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></span><span class="carte tourne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10c0-8 11-8 11 0v10M10.5 14.5L16 20l5.5-5.5"/></svg></span></div>
+  <h2>Les voisins aussi</h2>
+  <p>Un robot sur votre chemin ? Vous le poussez. Un trou derrière vous ? On vous y poussera peut-être aussi. Et après chaque carte, tout le monde tire.</p>
+ </div>
+ <div class="image film" data-film="voisins"><picture><source media="(max-width:599px)" srcset="medias/voisins-p.webp" width="780" height="1000"><img src="medias/voisins-l.webp" width="1600" height="900" alt="De nuit, devant une ville de néons, le homard tire au laser. Une souche en robe verte encaisse et s’envole." loading="lazy"></picture></div>
+</section>
+
+<section class="case degats" style="--ciel:#e8cfa3">
+ <div class="texte">
+  <div class="programme" role="img" aria-label="Carte 4 sur 5 : Recule"><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>1</b></span><span class="carte tourne passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-6q0-5 5-5h11M14 3l6 6-6 6"/></svg></span><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>3</b></span><span class="carte recule jouee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></span><span class="carte tourne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10c0-8 11-8 11 0v10M10.5 14.5L16 20l5.5-5.5"/></svg></span></div>
+  <h2>Les dégâts se paient</h2>
+  <p>Chaque dégât vous retire une carte, puis bloque des registres. Continuer cabossé, ou s’éteindre un tour pour réparer : à vous de voir.</p>
+ </div>
+ <div class="image film" data-film="degats"><picture><source media="(max-width:599px)" srcset="medias/degats-p.webp" width="780" height="1000"><img src="medias/degats-l.webp" width="1600" height="900" alt="Dans une clairière d’automne, une explosion projette en l’air un robot fait d’une bobine et de ciseaux. Deux autres regardent." loading="lazy"></picture></div>
+</section>
+
+<section class="case aventure" style="--ciel:#f2a8b1">
+ <div class="texte">
+  <div class="programme" role="img" aria-label="Carte 5 sur 5 : Demi-tour"><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>1</b></span><span class="carte tourne passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-6q0-5 5-5h11M14 3l6 6-6 6"/></svg></span><span class="carte avance passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg><b>3</b></span><span class="carte recule passee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></span><span class="carte tourne jouee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10c0-8 11-8 11 0v10M10.5 14.5L16 20l5.5-5.5"/></svg></span></div>
+  <h2>Et on y retourne</h2>
+  <p>L’Aventure compte 70 niveaux dans sept univers, d’une friche devenue village à une carte mère grande comme une ville. D’abord un tutoriel, puis des adversaires, puis leurs tirs : les ennuis arrivent un par un.</p>
+  <p>Envie d’improviser ? La partie libre tire un plateau au sort et vous oppose jusqu’à cinq robots, de débutants à redoutables.</p>
+ </div>
+ <div class="image film" data-film="aventure"><picture><source media="(max-width:599px)" srcset="medias/aventure-p.webp" width="780" height="1000"><img src="medias/aventure-l.webp" width="1600" height="900" alt="Le chemin de l’Aventure : le robot est au niveau 38, sur une table de couture qui se colorie à mesure qu’il avance. Plus loin, une arche annonce Val-des-Fougères." loading="lazy"></picture></div>
+</section>
+
+<section class="robots" aria-labelledby="robots">
+ <header><h2 id="robots">Sept robots, aucun raisonnable</h2>
+ <p>Chacun a son allure et sa façon de tirer. Tous jouent à égalité : choisissez à la tête.</p></header>
+ <ul class="planche"><li class="robot s7 bord" style="--ciel:#cfddb4"><div class="film" data-film="r-bombarde" data-retard="0"><picture><source media="(max-width:599px)" srcset="medias/r-bombarde-p.webp" width="780" height="567"><img src="medias/r-bombarde-l.webp" width="1100" height="800" alt="Une escargote de cuivre tire une courge avec le canon qui lui sert de coquille." loading="lazy"></picture></div><div class="legende"><h3>Bombarde</h3><p>Escargote de siège. Elle arrive toujours la dernière, ses courges jamais.</p></div></li>
+<li class="robot s5 bout" style="--ciel:#e8cfa3"><div class="film" data-film="r-collet" data-retard="800"><picture><source media="(max-width:599px)" srcset="medias/r-collet-p.webp" width="780" height="567"><img src="medias/r-collet-l.webp" width="1100" height="800" alt="Une souche en robe verte et collerette de piques lance un collet lesté de boules." loading="lazy"></picture></div><div class="legende"><h3>Collet-Monté</h3><p>Souche de bonne souche. Elle a horreur qu’on lui marche sur les racines, et tout prévu pour.</p></div></li>
+<li class="robot s4 bord" style="--ciel:#1a2221"><div class="film" data-film="r-tapinois" data-retard="1600"><picture><source media="(max-width:599px)" srcset="medias/r-tapinois-p.webp" width="780" height="567"><img src="medias/r-tapinois-l.webp" width="1100" height="800" alt="Un furtif violet, ras du sol, tire une fusée jaune sur un toit de nuit." loading="lazy"></picture></div><div class="legende"><h3>Tapinois</h3><p>Personne ne l’a vu venir. Il en est fier, et vexé que personne ne le lui dise.</p></div></li>
+<li class="robot s4" style="--ciel:#160b34"><div class="film" data-film="r-thermidor" data-retard="0"><picture><source media="(max-width:599px)" srcset="medias/r-thermidor-p.webp" width="780" height="567"><img src="medias/r-thermidor-l.webp" width="1100" height="800" alt="Un homard rouge tire des bulles des deux pinces, devant un canard en hologramme." loading="lazy"></picture></div><div class="legende"><h3>Thermidor</h3><p>Homard rescapé du bain bouillant. Depuis, il attaque le premier.</p></div></li>
+<li class="robot s4 bout" style="--ciel:#a9cbd9"><div class="film" data-film="r-oeuvre" data-retard="800"><picture><source media="(max-width:599px)" srcset="medias/r-oeuvre-p.webp" width="780" height="567"><img src="medias/r-oeuvre-l.webp" width="1100" height="800" alt="Un colosse jaune à casque de chantier tire un parpaing." loading="lazy"></picture></div><div class="legende"><h3>Gros-Œuvre</h3><p>Il démolit, il coule, il redémolit. Les finitions, ce n’est pas son rayon.</p></div></li>
+<li class="robot s5 bord" style="--ciel:#122f2e"><div class="film" data-film="r-fusible" data-retard="1600"><picture><source media="(max-width:599px)" srcset="medias/r-fusible-p.webp" width="780" height="567"><img src="medias/r-fusible-l.webp" width="1100" height="800" alt="Un chevalier disjoncteur lance un arc électrique." loading="lazy"></picture></div><div class="legende"><h3>Sire Fusible</h3><p>Il encaisse tout, puis il saute. Il appelle ça l’honneur, son électricien non.</p></div></li>
+<li class="robot s7 bout" style="--ciel:#ecd0c2"><div class="film" data-film="r-chas" data-retard="0"><picture><source media="(max-width:599px)" srcset="medias/r-chas-p.webp" width="780" height="567"><img src="medias/r-chas-l.webp" width="1100" height="800" alt="Une bobine de fil à monocle, montée sur des ciseaux, décoche une aiguille et son fil." loading="lazy"></picture></div><div class="legende"><h3>Maître Chas</h3><p>Un fil, une aiguille, un seul point. Il ne rate jamais sa cible, seulement le chas.</p></div></li></ul>
+</section>
+
+<section class="case fin sauts" style="--ciel:#cfddb4">
+ <div class="texte">
+  <h2>Bientôt sur iPhone, iPad et Android</h2>
+  <p>Gratuit, sans publicité ni achat. Sans compte ni connexion. Vous jouez seul contre des robots dirigés par le jeu, qui n’ont pas d’amis non plus.</p>
+ </div>
+ <div class="image film" data-film="fin"><picture><source media="(max-width:599px)" srcset="medias/fin-p.webp" width="780" height="1000"><img src="medias/fin-l.webp" width="1600" height="900" alt="L’escargote saute de joie au-dessus de la dernière balise, dans une gerbe d’étincelles. Les autres robots font la tête." loading="lazy"></picture></div>
+</section>
+</main>
+<footer></footer>
+<template id="pause"><button class="pause" type="button" data-pause="Mettre les animations en pause" data-reprise="Reprendre les animations"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8.4 5v14M15.6 5v14"/><path class="r" d="M7.5 4.6v14.8L19.3 12z"/></svg></button></template>
 </body>
 </html>
