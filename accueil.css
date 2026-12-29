@@ -43,8 +43,13 @@ h2{font:400 clamp(34px,4.6vw,68px)/1.06 var(--titre);letter-spacing:-.02em;text-
 .premiere .devise{max-width:17em;margin-top:.75em;font:400 clamp(21px,2.3vw,34px)/1.2 var(--titre)}
 .premiere .suite{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;max-width:none;margin-top:22px}
 .suite a{font-weight:700;padding:8px 0}
-.essai,.suite a.essai{display:inline-block;padding:12px 20px 13px;background:var(--jaune);color:var(--encre);border-radius:4px;font-weight:700;text-decoration:none;box-shadow:0 0 0 3px var(--encre)}
-.essai:hover{background:#ffd052}
+.essais{display:flex;flex-wrap:wrap;gap:14px}
+.essai,.suite a.essai{display:inline-flex;align-items:center;gap:12px;padding:9px 20px 10px 15px;background:var(--jaune);color:var(--encre);border-radius:4px;font-weight:700;line-height:1.15;text-align:left;text-decoration:none;box-shadow:0 0 0 3px var(--encre)}
+.essai svg{flex:none;width:30px;height:30px;fill:currentColor}
+.essai small{display:block;font-size:.76em;font-weight:500}
+a.essai:hover{background:#ffd052}
+.essai.attente{background:var(--papier);box-shadow:0 0 0 2px var(--encre)}
+.fin .essais{justify-content:center;margin-block:20px 16px}
 .fin .precision{font-size:.85em}
 
 /* --- Le thème du jeu : dans l'en-tête, puis dans le coin tant qu'il joue. --- */
